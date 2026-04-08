@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mundo Anime</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #111;
+      color: white;
+      text-align: center;
+    }
+    header {
+      background: #ff4757;
+      padding: 20px;
+      font-size: 30px;
+    }
+    .anime {
+      margin: 20px;
+      padding: 15px;
+      background: #222;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>🌸 Mundo Anime 🌸</header>
+
+<div class="anime">
+  <h2>Naruto</h2>
+  <p>Historia de un ninja que quiere ser Hokage.</p>
+</div>
+
+<div class="anime">
+  <h2>Attack on Titan</h2>
+  <p>Humanos luchando contra titanes gigantes.</p>
+</div>
+
+<div class="anime">
+  <h2>Demon Slayer</h2>
+  <p>Un joven combate demonios para salvar a su hermana.</p>
+</div>
+
+<footer>
+  <p>© 2026 Mundo Anime</p>
+</footer>
+
+</body>
+</html>
